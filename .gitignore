@@ -1,23 +1,56 @@
-# CMake build output
-/build/
-/cmake-build-*/
-CMakeFiles/
-CMakeCache.txt
-cmake_install.cmake
-CTestTestfile.cmake
-Makefile
-*.sln
-*.vcxproj
-*.vcxproj.filters
-*.vcxproj.user
+# Build directories
+build/
+build-*/
+out/
+cmake-build-*/
+Debug/
+Release/
+x64/
+x86/
 
-# Compiled binaries and libraries
+# Compiled files
 *.exe
 *.dll
-*.so
-*.dylib
-*.a
 *.lib
 *.obj
 *.o
+*.a
+*.so
+*.dylib
 *.pdb
+*.ilk
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+Testing/
+Makefile
+compile_commands.json
+
+# Visual Studio
+.vs/
+*.sln
+*.slnx
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.suo
+
+# VS Code
+.vscode/
+
+# Temporary files and logs
+*.log
+*.tmp
+*.bak
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local environment
+.env
+.env.local
