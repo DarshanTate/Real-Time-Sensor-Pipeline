@@ -212,6 +212,3 @@ sensor-pipeline/
 - Latency samples are retained in memory to calculate percentiles; very long/high-rate runs can consume substantial memory.
 - Benchmarks are machine- and load-dependent. Compare repeated runs and report the environment and configuration.
 
-## License
-
-Add a license before public distribution if you intend to grant reuse rights. Until then, all rights are reserved by the repository owner.
